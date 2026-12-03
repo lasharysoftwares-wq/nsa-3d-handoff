@@ -1,0 +1,14 @@
+{
+  "product": "Zalvera Lotion",
+  "slug": "zalvera-lotion",
+  "file": "zalvera-lotion-animated.glb",
+  "bytes": 890820,
+  "sha256": "fa7db51fb3f8241fb6d9b078a4ba8f9b3f20e12cc38aa0c8910df267738d6eda",
+  "status": "Staging pilot",
+  "animations": [
+    "Cap_Open",
+    "Cap_Close",
+    "Pump_Press"
+  ],
+  "notes": "Play clips on user request. Pump_Press assumes the cap has been removed. The label seam and rear fine print need closer verification."
+}
